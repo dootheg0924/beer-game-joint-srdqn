@@ -1,0 +1,6 @@
+tensorflow==2.21.0
+matplotlib==3.10.8
+# numpyencoder uses aliases removed in NumPy 2.
+numpy==1.26.4
+numpyencoder==0.3.2
+-r beer_game/experiments/partner_diagnostics/requirements.txt

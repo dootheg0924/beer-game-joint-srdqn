@@ -1,0 +1,158 @@
+{
+  "candidates": {
+    "0.001": 23.41974609375,
+    "0.01": 22.091669921875,
+    "0.1": 21.383251953125,
+    "1.0": 23.08296875
+  },
+  "lambda": 0.1,
+  "pilot": [
+    {
+      "best_episode": 800,
+      "lambda": 0.001,
+      "method": "supply_joint",
+      "seed": 104,
+      "summary_sha256": "c7841ad22095a066167bdc14db7d0610d7626f9cfedfeb2ce00f8a1b4c000356",
+      "validation_cost": 20.4846484375
+    },
+    {
+      "best_episode": 2400,
+      "lambda": 0.001,
+      "method": "supply_detached",
+      "seed": 104,
+      "summary_sha256": "efb67a0583e56f9eebc3435822cfaf189cac748dbef598574bbaf3576f103948",
+      "validation_cost": 17.69921875
+    },
+    {
+      "best_episode": 2400,
+      "lambda": 0.001,
+      "method": "supply_joint",
+      "seed": 105,
+      "summary_sha256": "09cc00d2ffbcba0f55f1aa27d36b4f6680ac187500b45c7089234b084801a3df",
+      "validation_cost": 26.9547265625
+    },
+    {
+      "best_episode": 400,
+      "lambda": 0.001,
+      "method": "supply_detached",
+      "seed": 105,
+      "summary_sha256": "4065df9e9703f7ab6fbfec8debf3073339b3392cd87e30e95509dee1535da683",
+      "validation_cost": 28.540390625
+    },
+    {
+      "best_episode": 600,
+      "lambda": 0.01,
+      "method": "supply_joint",
+      "seed": 104,
+      "summary_sha256": "8ff8f9cb58a30442029520424995d473c2b87d2dc0a207bcfbf1766565b57133",
+      "validation_cost": 17.480546875
+    },
+    {
+      "best_episode": 2000,
+      "lambda": 0.01,
+      "method": "supply_detached",
+      "seed": 104,
+      "summary_sha256": "a958f7f13ff34020dcb4a3923c59a5fb8f6d4d441e3a325a540896b0b780e72c",
+      "validation_cost": 17.177929687499997
+    },
+    {
+      "best_episode": 400,
+      "lambda": 0.01,
+      "method": "supply_joint",
+      "seed": 105,
+      "summary_sha256": "19cfb3b2433bb98abed8cbfc04343fffe2688efe8ed03194fd3315ef061123d2",
+      "validation_cost": 23.100820312499998
+    },
+    {
+      "best_episode": 1600,
+      "lambda": 0.01,
+      "method": "supply_detached",
+      "seed": 105,
+      "summary_sha256": "622fce615c78fe0301186195b6a73584258b13b0557f450ea3bbe6ce420017a3",
+      "validation_cost": 30.6073828125
+    },
+    {
+      "best_episode": 1800,
+      "lambda": 0.1,
+      "method": "supply_joint",
+      "seed": 104,
+      "summary_sha256": "d697524ec0f4a9ee0e49315f36b1706e08853a01a2278bd1fa7066aa6edf19b1",
+      "validation_cost": 18.78546875
+    },
+    {
+      "best_episode": 800,
+      "lambda": 0.1,
+      "method": "supply_detached",
+      "seed": 104,
+      "summary_sha256": "92b7f48194064ee780ccfbd77b2d81e1b686e796d1ee74978e258cfd9838ce55",
+      "validation_cost": 20.548632812500003
+    },
+    {
+      "best_episode": 600,
+      "lambda": 0.1,
+      "method": "supply_joint",
+      "seed": 105,
+      "summary_sha256": "56290bf8821564a6fd3f2ca5c0adbc3098fbefeb81276e20c24f328c304ac2da",
+      "validation_cost": 19.1087890625
+    },
+    {
+      "best_episode": 600,
+      "lambda": 0.1,
+      "method": "supply_detached",
+      "seed": 105,
+      "summary_sha256": "19997b32fe8f0e1d9316777457a4f1f070461ed8e9a0dfb7aa00c9ad44df1cf3",
+      "validation_cost": 27.0901171875
+    },
+    {
+      "best_episode": 600,
+      "lambda": 1.0,
+      "method": "supply_joint",
+      "seed": 104,
+      "summary_sha256": "30eb9f0b311bd152f4b4f48f82119dff82939b8852f6789f8fb64618df5e2bdf",
+      "validation_cost": 18.0615234375
+    },
+    {
+      "best_episode": 400,
+      "lambda": 1.0,
+      "method": "supply_detached",
+      "seed": 104,
+      "summary_sha256": "a5e4450b82969b44bdd9413eb78a9b486f38f99dda7df49e8c0c9a304fbcd47a",
+      "validation_cost": 24.637109375
+    },
+    {
+      "best_episode": 2400,
+      "lambda": 1.0,
+      "method": "supply_joint",
+      "seed": 105,
+      "summary_sha256": "4b052c97bcd93e5dd8410b16e22ec0790cde1a3997e551ff79629c2903769189",
+      "validation_cost": 24.4259375
+    },
+    {
+      "best_episode": 400,
+      "lambda": 1.0,
+      "method": "supply_detached",
+      "seed": 105,
+      "summary_sha256": "dafb2ff9b4f47e9068e51b83e8cde2c7c280172bf76dabd4d99592b0a857d0df",
+      "validation_cost": 25.2073046875
+    }
+  ],
+  "rule": "minimum mean validation-best cost of two methods and two seeds",
+  "source_sha256": {
+    "beer_game/experiments/demand.py": "1e58ae69a56bd99f1ff202367352d6ffaa74691a909453ba05b7d536d0ea580a",
+    "beer_game/experiments/local_supply_auxiliary/data.py": "662acd68536e1377e69c49931738436f6f4e9c43aefce7c1667e6fae56e99c2a",
+    "beer_game/experiments/local_supply_auxiliary/evaluate.py": "ecac8842ca3a95883545215362ec703504f0b9ca287cb9e45e7c77a30165bfeb",
+    "beer_game/experiments/local_supply_auxiliary/model.py": "db0205de161410eb1405ceea595ce0d5782df57e816ac1e2a2f310d015322c0f",
+    "beer_game/experiments/local_supply_auxiliary/replay.py": "888401974e6b8f536fc79ebd461f5d4130a1faa9000f61c740b80b9bccfdbcd9",
+    "beer_game/experiments/local_supply_auxiliary/train.py": "f8a928f27b6d000884f1670c51276fec7c454b4a24d14f974881ea1010851032",
+    "beer_game/experiments/partner_diagnostics/simulation.py": "8b99e579ac7696cbe5ddc251cfc7f6a97ca6df4a3aff699e8a28e21bdab50e7b",
+    "beer_game/experiments/train.py": "b18132afab0d9a1f838428276d58303382b263f4e648fcbe4e7c5e3f54e3b028",
+    "beer_game/models/agent_model.py": "7f78b820bd98727e23856dce51a595c1378cbb4a32e1bd266e916b526874238d",
+    "beer_game/models/srdqn.py": "fb57489387b4445dd7f45a1c04de44429728c06ead6a9e72fcbee1b471a46aa8",
+    "beer_game/simulator/agent.py": "4ef77f22cb5496f5488499af0baffd8540d76fa3bff2da5af39641a7b31f24ba",
+    "beer_game/simulator/config.py": "38cb801b3413231ef278acc99dd762e884b526c4834b5634327f756632cc770c",
+    "beer_game/simulator/game.py": "20f3834495f9904414f316c1d5cf92d970faa3607332ee244063f4adfd9ee8ec",
+    "beer_game/simulator/layout.py": "02317c2dbc84f08a2f803ed0ea23408cbe692630314d4846aac73204d03115c0",
+    "beer_game/simulator/warehouse.py": "7bd240fd6801a2c9ee2c6823dce154ad6c6d345636e8077a14dc2b0d30c23f9b"
+  },
+  "split_sha256": "a604bb3a661061cc71feba59c8d3b8e6484e7ba83462f44d4fd11cca3ca5172b"
+}

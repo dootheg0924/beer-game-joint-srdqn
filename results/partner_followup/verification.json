@@ -1,0 +1,8 @@
+{
+  "checkpoint_hashes_verified": true,
+  "independent_replay_fixed_cost_draws_exact": 307200,
+  "matched_factual_snapshot_pairs": 384,
+  "original_seed4_cost_draws_exact": 245760,
+  "verified_snapshot_shard_rows": 1920,
+  "verified_source_file_references": 58
+}

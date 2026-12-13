@@ -1,0 +1,28 @@
+{
+  "checkpoint_hashes_verified": true,
+  "diagnostic_smoke_passed": [
+    "base_stock_and_mixed",
+    "base_stock"
+  ],
+  "resume_unchanged_npz_files": 129,
+  "rq1_cpu_smoke_passed": true,
+  "rq1_result_check_passed": true,
+  "same_budget_replay_32": {
+    "classifier_float_arrays_compared": 48,
+    "exact_arrays": 1755,
+    "largest_classifier_float_difference": 4.440892098500626e-16,
+    "raw_archives_compared": 129
+  },
+  "scalar_branch_comparisons": 480,
+  "scalar_episodes": {
+    "base_stock": 32,
+    "mixed": 32
+  },
+  "shorter_budget_prefix": {
+    "classifier_float_arrays_compared": 48,
+    "exact_arrays": 1755,
+    "largest_classifier_float_difference": 5.551115123125783e-16,
+    "raw_archives_compared": 129
+  },
+  "unit_tests_passed": 14
+}

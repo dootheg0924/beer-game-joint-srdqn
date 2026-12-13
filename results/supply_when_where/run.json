@@ -1,0 +1,29 @@
+{
+  "base_commit": "76051dbfdaf12d2ed75f88fad07ff1240937f64e",
+  "checkpoint_manifest_sha256": "597b8f61ee1b176dd6038336540cacfb02dda6326ae7efcc9ec00c226966656d",
+  "demand_manifest_sha256": "833c0ce0f174ed3058ba6d29dfc2a53fbfd8fcd2097345e9cefe62d1514f8d89",
+  "history_length": 10,
+  "lead_times": "original fixed RQ1",
+  "original_final_episode_csv_sha256": "d9b1fec2686511a84ce76856418faefc20ccb4e42967387c710d74deb3632051",
+  "policy": "frozen greedy",
+  "simulation_source_sha256": {
+    "beer_game/experiments/local_supply_auxiliary/model.py": "db0205de161410eb1405ceea595ce0d5782df57e816ac1e2a2f310d015322c0f",
+    "beer_game/experiments/local_supply_auxiliary/replay.py": "888401974e6b8f536fc79ebd461f5d4130a1faa9000f61c740b80b9bccfdbcd9",
+    "beer_game/experiments/partner_diagnostics/simulation.py": "8b99e579ac7696cbe5ddc251cfc7f6a97ca6df4a3aff699e8a28e21bdab50e7b",
+    "beer_game/experiments/supply_when_where/rollout.py": "e4ef01ed09bb45d6c33f67bcc25408c92d5f2fce54118a09c04c04e0834a11ce"
+  },
+  "switch_at": 50,
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "tensorflow": "2.21.0"
+  },
+  "warehouse_observation": [
+    "backlog",
+    "on_hand",
+    "outstanding_orders",
+    "previous_receipt",
+    "arrival_order"
+  ]
+}

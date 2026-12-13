@@ -1,0 +1,37 @@
+{
+  "collectors": [
+    "supply_matched",
+    "supply_joint"
+  ],
+  "draws": 256,
+  "mc_horizon": 24,
+  "mc_paths": 8,
+  "mc_seed": 2026121302,
+  "methods": [
+    "mixed",
+    "supply_matched",
+    "supply_joint",
+    "supply_detached"
+  ],
+  "original_checkpoints_sha256": "597b8f61ee1b176dd6038336540cacfb02dda6326ae7efcc9ec00c226966656d",
+  "original_seeds": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "policy_paths": 32,
+  "sensitivity_paths": 2,
+  "times": [
+    12,
+    44,
+    76
+  ],
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "tensorflow": "2.21.0"
+  }
+}

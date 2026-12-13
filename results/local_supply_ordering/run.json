@@ -1,0 +1,32 @@
+{
+  "analysis_sha256": "b503425d2893b863ff4bf69d716d937d6b4a97d05912c513fb341f3116ad715f",
+  "b_states": 7680,
+  "c_primary_states": 1920,
+  "c_sensitivity_states": 480,
+  "continuation_horizon": 24,
+  "draws": 256,
+  "manifest_sha256": {
+    "demand_manifest.json": "915af751f5ee237836220a89bca57197d005809197492d9dc900bbce2dedfa9d",
+    "design.json": "059d9a03f7f320fd0f875898a3eefe10acf3b477ad114255a1d73f2bb72330ac",
+    "original_checkpoints.json": "597b8f61ee1b176dd6038336540cacfb02dda6326ae7efcc9ec00c226966656d"
+  },
+  "policy_files_sha256": {
+    "s4.npz": "348bb4a5a71f63003f9f20dbeba7c0d7b34424628be38bbca2538e39d5648979",
+    "s5.npz": "d923ac0fb60b9df1ca545664427efee2bc93fa353bc45bb558097c67080d5471",
+    "s6.npz": "aff85978379fa69fe42896997dcd0c225c16b4dfced4ef3b0ffe31e6787252f5",
+    "s7.npz": "d3be2570dbcb627649fa3b71e29f315f1819e7a07914320c3c50569fbd99ba4e",
+    "s8.npz": "0ff9d51e1e47723dc2b30593c1b12426e6a9851956e917a6adb9d0089bf3ccb4"
+  },
+  "positive_cost_difference_means": "Joint costs more over the 24-period continuation",
+  "primary_unique_first_orders": 7624,
+  "sensitivity_unique_first_orders": 1848,
+  "supply_context_files_sha256": {
+    "s4.npz": "447ebd90dfbd07b4c19acdb94ffe31802156cd9c708bce2d8b2fc3b711c31ab8",
+    "s5.npz": "0a4c17e6f5844766603c9277c1a7a6ac79857c4980c6792c02da7548dc955e63",
+    "s6.npz": "daec2ff045c53aabf1ebf404d405eda25742db42667f5f67fa0f2d61995b995e",
+    "s7.npz": "173fd136fb09f59850ec3d88f60d28d1f222eb03746d3d5d9aeddac3c1dcfa8b",
+    "s8.npz": "bb06784f26c0fd6360fdd0a378e47fbdb8628d58a9630fbe9809128c0c78d047"
+  },
+  "supply_draws": 128,
+  "supply_seed": 2026121303
+}

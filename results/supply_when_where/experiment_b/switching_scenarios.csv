@@ -1,0 +1,17 @@
+scenario,target,direction,initial,terminal,unchanged_context,switch_at,control
+BBB->SBB,retailer,B->S,BBB,SBB,BB,50,BBB
+BBS->SBS,retailer,B->S,BBS,SBS,BS,50,BBS
+BSB->SSB,retailer,B->S,BSB,SSB,SB,50,BSB
+BSS->SSS,retailer,B->S,BSS,SSS,SS,50,BSS
+SBB->BBB,retailer,S->B,SBB,BBB,BB,50,SBB
+SBS->BBS,retailer,S->B,SBS,BBS,BS,50,SBS
+SSB->BSB,retailer,S->B,SSB,BSB,SB,50,SSB
+SSS->BSS,retailer,S->B,SSS,BSS,SS,50,SSS
+BBB->BSB,distributor,B->S,BBB,BSB,BB,50,BBB
+BBS->BSS,distributor,B->S,BBS,BSS,BS,50,BBS
+BSB->BBB,distributor,S->B,BSB,BBB,BB,50,BSB
+BSS->BBS,distributor,S->B,BSS,BBS,BS,50,BSS
+SBB->SSB,distributor,B->S,SBB,SSB,SB,50,SBB
+SBS->SSS,distributor,B->S,SBS,SSS,SS,50,SBS
+SSB->SBB,distributor,S->B,SSB,SBB,SB,50,SSB
+SSS->SBS,distributor,S->B,SSS,SBS,SS,50,SSS

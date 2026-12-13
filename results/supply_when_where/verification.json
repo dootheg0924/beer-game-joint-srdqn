@@ -1,0 +1,43 @@
+{
+  "a1": {
+    "original_episodes_csv_npz_matched": 40960,
+    "published_combination_rows_matched": 160,
+    "published_contrast_rows_matched": 4,
+    "published_model_rows_matched": 4,
+    "published_seed_rows_matched": 20
+  },
+  "export": {
+    "path_reconstructed_primary_seed_contrasts": 10,
+    "stage_sum_identity": true,
+    "weighted_time_window_identity": true
+  },
+  "full": {
+    "checkpoint_count": 20,
+    "full_archive_deterministic_replays": 0,
+    "max_scalar_prediction_difference": 5.7220458984375e-06,
+    "no_switch_zero_episodes": 0,
+    "original_action_and_receipt_cases": 20,
+    "original_final_episodes_exact": 40960,
+    "paired_episodes_checked": 81920,
+    "scalar_cases": 100,
+    "scalar_periods": 10000,
+    "valid_targets_checked": 11550720
+  },
+  "independent_full_replay": {
+    "archives_compared": 20,
+    "byte_identical_archives": 20,
+    "exact_arrays": 940
+  },
+  "smoke": {
+    "checkpoint_count": 4,
+    "full_archive_deterministic_replays": 4,
+    "max_scalar_prediction_difference": 5.7220458984375e-06,
+    "no_switch_zero_episodes": 128,
+    "original_action_and_receipt_cases": 0,
+    "original_final_episodes_exact": 0,
+    "paired_episodes_checked": 256,
+    "scalar_cases": 20,
+    "scalar_periods": 2000,
+    "valid_targets_checked": 36096
+  }
+}

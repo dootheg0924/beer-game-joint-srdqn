@@ -1,0 +1,5 @@
+snapshot_id,training_seed,path_id,time,collector,partner,inventory_position,on_hand,incoming,outstanding,order,models,selection_cost,evaluation_cost,lo,hi,reference
+256,4,0,44,supply_matched,BBB,3.0,0.0,1.0,14.0,0.0,,299.3125,298.046875,282.97072382811035,313.12302617188965,False
+256,4,0,44,supply_matched,BBB,3.0,0.0,1.0,14.0,1.0,supply_joint,293.40625,291.671875,276.8559540807001,306.4877959192999,False
+256,4,0,44,supply_matched,BBB,3.0,0.0,1.0,14.0,2.0,supply_detached,285.296875,285.625,271.81828905626764,299.43171094373236,False
+256,4,0,44,supply_matched,BBB,3.0,0.0,1.0,14.0,3.0,mixed|supply_matched,279.03125,281.578125,268.95552236090043,294.20072763909957,True

@@ -1,0 +1,10 @@
+{
+  "completed_runs": 4,
+  "final_episodes": 128,
+  "frozen_scalar_cases_matched": 32,
+  "optimizer_checkpoints_checked": 8,
+  "phase": "smoke",
+  "td_updates": 132,
+  "training_interactions": 256,
+  "valid_final_auxiliary_targets": 1280
+}

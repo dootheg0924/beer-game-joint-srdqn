@@ -1,0 +1,4 @@
+study,split,episodes,seed,mixed_cost,oracle_cost,oracle_minus_mixed
+early,legacy_test,1200,4,26.175875,26.10305,-0.0728250000000017
+early,legacy_test,1200,5,21.7302,16.023775,-5.706424999999999
+early,legacy_test,1200,6,20.80545,15.567450000000001,-5.2379999999999995

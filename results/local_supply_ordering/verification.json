@@ -1,0 +1,57 @@
+{
+  "per_seed": [
+    {
+      "common_state_scores": 6208,
+      "original_final_episodes_exact": 8192,
+      "scalar_counterfactual_branches": 160,
+      "scalar_opening_states": 16,
+      "scalar_supply_cases": 12,
+      "seed": 4,
+      "snapshot_and_mc_tables_checked": 2
+    },
+    {
+      "common_state_scores": 6208,
+      "original_final_episodes_exact": 8192,
+      "scalar_counterfactual_branches": 160,
+      "scalar_opening_states": 16,
+      "scalar_supply_cases": 12,
+      "seed": 5,
+      "snapshot_and_mc_tables_checked": 2
+    },
+    {
+      "common_state_scores": 6208,
+      "original_final_episodes_exact": 8192,
+      "scalar_counterfactual_branches": 160,
+      "scalar_opening_states": 16,
+      "scalar_supply_cases": 12,
+      "seed": 6,
+      "snapshot_and_mc_tables_checked": 2
+    },
+    {
+      "common_state_scores": 6208,
+      "original_final_episodes_exact": 8192,
+      "scalar_counterfactual_branches": 160,
+      "scalar_opening_states": 16,
+      "scalar_supply_cases": 12,
+      "seed": 7,
+      "snapshot_and_mc_tables_checked": 2
+    },
+    {
+      "common_state_scores": 6208,
+      "original_final_episodes_exact": 8192,
+      "scalar_counterfactual_branches": 160,
+      "scalar_opening_states": 16,
+      "scalar_supply_cases": 12,
+      "seed": 8,
+      "snapshot_and_mc_tables_checked": 2
+    }
+  ],
+  "totals": {
+    "common_state_scores": 31040,
+    "original_final_episodes_exact": 40960,
+    "scalar_counterfactual_branches": 800,
+    "scalar_opening_states": 80,
+    "scalar_supply_cases": 60,
+    "snapshot_and_mc_tables_checked": 10
+  }
+}

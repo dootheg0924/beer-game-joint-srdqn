@@ -1,0 +1,13 @@
+study,split,episodes,seed,neighbor,target,within_seed_combination_r
+early,legacy_test,2400,all,retailer,il,0.23234842438925707
+early,legacy_test,2400,all,retailer,oo,0.027921861684920744
+early,legacy_test,2400,all,retailer,order,-0.11429778198937637
+early,legacy_test,2400,all,distributor,il,0.45419493196979066
+early,legacy_test,2400,all,distributor,oo,0.3621811058147894
+early,legacy_test,2400,all,distributor,order,0.27324550081084276
+long,final,4000,all,retailer,il,0.28714200689876207
+long,final,4000,all,retailer,oo,-8.117587939677925e-05
+long,final,4000,all,retailer,order,-0.07224848216454788
+long,final,4000,all,distributor,il,0.34814051667839624
+long,final,4000,all,distributor,oo,0.17538596002637807
+long,final,4000,all,distributor,order,0.2099037654148797

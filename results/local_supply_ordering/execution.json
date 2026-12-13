@@ -1,0 +1,14 @@
+{
+  "new_training_runs": 0,
+  "full_rollout_wall_seconds": {
+    "policy": 62.85,
+    "context": 11.63
+  },
+  "verification_wall_seconds": 24.41,
+  "passed_unit_tests": 27,
+  "independent_reexport_byte_identical_files": 36,
+  "independent_seed_4_byte_identical_shards_sha256": {
+    "policy/s4.npz": "348bb4a5a71f63003f9f20dbeba7c0d7b34424628be38bbca2538e39d5648979",
+    "context/s4.npz": "447ebd90dfbd07b4c19acdb94ffe31802156cd9c708bce2d8b2fc3b711c31ab8"
+  }
+}
