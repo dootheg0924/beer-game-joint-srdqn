@@ -1,0 +1,29 @@
+{
+  "cases": {
+    "basic": {
+      "legacy_100_max_abs_error": 0.0,
+      "legacy_101_max_abs_error": 0.0,
+      "paths": 3,
+      "physical_100_max_abs_error": 0.0
+    },
+    "classic": {
+      "legacy_100_max_abs_error": 0.0,
+      "legacy_101_max_abs_error": 0.0,
+      "paths": 1,
+      "physical_100_max_abs_error": 0.0
+    },
+    "normal": {
+      "legacy_100_max_abs_error": 0.0,
+      "legacy_101_max_abs_error": 0.0,
+      "paths": 3,
+      "physical_100_max_abs_error": 0.0
+    },
+    "uniform": {
+      "legacy_100_max_abs_error": 0.0,
+      "legacy_101_max_abs_error": 0.0,
+      "paths": 3,
+      "physical_100_max_abs_error": 0.0
+    }
+  },
+  "upstream_commit": "ca2bb90a5ee3a45fa89cfadf56354369a62bf5a8"
+}
