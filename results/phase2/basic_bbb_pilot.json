@@ -1,0 +1,94 @@
+{
+  "bbb": {
+    "bbb_validation": {
+      "by_partner": {
+        "BBB": 117.315625
+      },
+      "checkpoint_episode": 200,
+      "cost": 117.315625,
+      "episodes": 64,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00200-u8p88nn0",
+      "best_episode": 200,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "f24c8e121b2ecc9f5ceaedd1574a8d0c4a05d8e96b72bf5247619beccd1301e9",
+          "network.index": "6707427e1e46e47d1831040b6abdf7dc94759beb64b452ffe9f42ac80d3a2043"
+        },
+        "last": {
+          "network.data-00000-of-00001": "f24c8e121b2ecc9f5ceaedd1574a8d0c4a05d8e96b72bf5247619beccd1301e9",
+          "network.index": "6707427e1e46e47d1831040b6abdf7dc94759beb64b452ffe9f42ac80d3a2043"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 200,
+      "inference_parameters": 41011,
+      "interactions": 20000,
+      "last": "checkpoints/00200-u8p88nn0",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "939e4914dc56290ac5ee83f16c5954ee64707602977bdca42780648dccf78f74",
+      "syncs": 16,
+      "updates": 15001,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 117.315625
+    }
+  },
+  "demand_manifest_sha256": "17b625968f33e74a5fb11c99a0153e5d0abdd900fe410ef3dc40862d82b718e7",
+  "horizon": 100,
+  "mixed": {
+    "bbb_validation": {
+      "by_partner": {
+        "BBB": 77.70406249999999
+      },
+      "checkpoint_episode": 200,
+      "cost": 77.70406249999999,
+      "episodes": 64,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00200-rz0serjp",
+      "best_episode": 200,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "38af8c6525b9b90718b09d94faf1b916a3f478e1aa09abb1140e0c1a4137572a",
+          "network.index": "aea513c7b5f81a145e3af2d624633e77fc92b2b19607dd48ef6a9d0171a9da0d"
+        },
+        "last": {
+          "network.data-00000-of-00001": "38af8c6525b9b90718b09d94faf1b916a3f478e1aa09abb1140e0c1a4137572a",
+          "network.index": "aea513c7b5f81a145e3af2d624633e77fc92b2b19607dd48ef6a9d0171a9da0d"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 200,
+      "inference_parameters": 41011,
+      "interactions": 20000,
+      "last": "checkpoints/00200-rz0serjp",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "d8df228eb1401b8c1805b201d09ef7584a8073a573501037d302f6887a79aa8f",
+      "syncs": 16,
+      "updates": 15001,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 57.65632812500001
+    }
+  },
+  "same_train_path_schedule": true,
+  "seed": 4
+}

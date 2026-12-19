@@ -1,0 +1,794 @@
+{
+  "basic/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 19.375
+      },
+      "checkpoint_episode": 2,
+      "cost": 19.375,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-gq8324jl",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "644decea1f934a51a2c7b7898f43f2fd3c9af8b59e7d076bf8eeba16b013bc5d",
+          "network.index": "83c508e60f4a4ce74898238fb6bc9bfb5f3840c7ee347fd0b2f3d327072145fe"
+        },
+        "last": {
+          "network.data-00000-of-00001": "8cfbbde726a34d95b44a7e760d4a10d29212b5acb94f0477d3eb2daa50367b6f",
+          "network.index": "da3108ac08e1a63c4bf9bb9b3d14286060096f0b88143f09c49c74075728986f"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-nvehuzoi",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "31a0ba7deb6a8223c0bd1a871d5ccf8770f68a9d9ff0d0b65d699ff24f22ff7e",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 17.28125
+    }
+  },
+  "basic/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 18.40625
+      },
+      "checkpoint_episode": 2,
+      "cost": 18.40625,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-lhqa00gg",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "12922d080fac0a50a18f542022fdf9feffa59d7a05ddec69e3e8aed67cf28c16",
+          "network.index": "b465e1ae849ae951f9ba0e1be9c8a59a8d569c60020be044a828265baf54e91b"
+        },
+        "last": {
+          "network.data-00000-of-00001": "435baee6545293c91785247a21fad65b89a5d0692baa01f73c11521d77bb67d7",
+          "network.index": "3bdc050d9ea8c2fa24702df91fdb97c3d5dbd754ef382b24429c72951051bfe7"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-_daa70oc",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "c02171ccf986acd87ba5abe4eb4b8593108e35441fdc8fa083eefb46c47823d8",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 16.21875
+    }
+  },
+  "basic/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 16.75
+      },
+      "checkpoint_episode": 2,
+      "cost": 16.75,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-1c6p5rka",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "ada751204f691d25f0bba666b03e7ddfedd380775dd21dfc97f88f9bf1a12985",
+          "network.index": "22fc6be9c0f75c2fa88d36619ef8021047f7e196b898d1507690b44bfe36ec29"
+        },
+        "last": {
+          "network.data-00000-of-00001": "e6f91a38a11d644c8763acfd7845d1c414b9bc97fa02096843951a77644b0242",
+          "network.index": "d27600ec8d91d9966bf0333aef1695023b2bb0f3c5c2e2526d0f6bca00aacee3"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-ymvpwxfs",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "0ed7d06e731143ce18740138bff45a25358f38dbaa09d330d5303528adac9e29",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 13.96875
+    }
+  },
+  "basic_current_receipt/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 19.375
+      },
+      "checkpoint_episode": 2,
+      "cost": 19.375,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-jop3d_fz",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "9b6535d1d0b7f1779e398880c1606fe29947be7fdc527c7504d8276542e23659",
+          "network.index": "b96e5509a43d3c1cfa20f62d55f3a223c286166bb1176bc58590c72420fa2b1b"
+        },
+        "last": {
+          "network.data-00000-of-00001": "1977c61e7a469dde72996b996760b146c3ea357ca6a1d07accc4e04b30edf3cb",
+          "network.index": "3d97058523a9961512289d90ef7b3c41987a99df3cbd1bb649f5a42bb459d7fb"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-b7qfvz9x",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "31a0ba7deb6a8223c0bd1a871d5ccf8770f68a9d9ff0d0b65d699ff24f22ff7e",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 17.28125
+    }
+  },
+  "basic_current_receipt/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 18.375
+      },
+      "checkpoint_episode": 8,
+      "cost": 18.375,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00008-ijpcn_b1",
+      "best_episode": 8,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "cbb99f070517ab1c08723a4eb1f65ebe7e0fa8b0c624c9b508dd89ee559ff1ab",
+          "network.index": "7457995054048b11b689bef594ed52af781bd1654c7ca5c1d9d9756ed6bb2aed"
+        },
+        "last": {
+          "network.data-00000-of-00001": "cbb99f070517ab1c08723a4eb1f65ebe7e0fa8b0c624c9b508dd89ee559ff1ab",
+          "network.index": "7457995054048b11b689bef594ed52af781bd1654c7ca5c1d9d9756ed6bb2aed"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-ijpcn_b1",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "c02171ccf986acd87ba5abe4eb4b8593108e35441fdc8fa083eefb46c47823d8",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 16.1875
+    }
+  },
+  "basic_current_receipt/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 16.75
+      },
+      "checkpoint_episode": 2,
+      "cost": 16.75,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-6bgnu6zk",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "8f8dde67fda87157e0e58a0b37e015dbd8e9446620f396e68b31d9b66acae6f3",
+          "network.index": "79cc496ee27417e821964e588c4b263a57a610eed5e7e4af936051dd917782a4"
+        },
+        "last": {
+          "network.data-00000-of-00001": "21e9cd2b957cc09fb39dc8f9cf5feeeae15cf6fdd3f56796290908a026230c42",
+          "network.index": "98677220a9181fa1d8dd5c3ee769b6094f0dd0aba56bb62a0ac8c958f1f8105f"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41011,
+      "interactions": 128,
+      "last": "checkpoints/00008-hznxgrfx",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41011,
+      "schedule_sha256": "0ed7d06e731143ce18740138bff45a25358f38dbaa09d330d5303528adac9e29",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 13.96875
+    }
+  },
+  "classic/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 18.65625
+      },
+      "checkpoint_episode": 2,
+      "cost": 18.65625,
+      "episodes": 1,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-vzsvnx_3",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "0e8b6a97f0794e4e33b90ce738967e014a3a8094da543a53c817450358fd054d",
+          "network.index": "0d4242a4fe8b354e0e61db397186f71c1f11355d89e67ef4ae022f334ed0838e"
+        },
+        "last": {
+          "network.data-00000-of-00001": "dbcb6613113fb1ee2ffa9b2d79b8d8fb6914099de07c85e48759ab16c6085989",
+          "network.index": "e25659b3e424efb6bdb9e6a932c8b41ada5815796a83836d3fa5e559a35c2155"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-l5tbpvs8",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "92f4022a523ead82da120fb3dae1aae7759e048549877ca56f56b74b5f4d36f4",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 18.65625
+    }
+  },
+  "classic/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 20.5
+      },
+      "checkpoint_episode": 2,
+      "cost": 20.5,
+      "episodes": 1,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-4sj4jp32",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "f4aeae6486468109d831ebf85f361fe7148d770130d71aeea0b3f4bd05f62b56",
+          "network.index": "c669ad9996f6cacb0ce7d7be74af19cb2edb1db66a8533e25aaf192f9db0d512"
+        },
+        "last": {
+          "network.data-00000-of-00001": "37f37e6db1a13264e6256749c49d57d32203f6d4b54ea9df2a965807a72e9c86",
+          "network.index": "7d3e5f30e20012dae9521996bf56d2eadc623673833bb5d4748d75d5d64d2fd4"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-zi84126o",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "e179491fc0720cf68e40d868fb9bda36db14d48258ba4318f7ff33fb0a9b711b",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 20.5
+    }
+  },
+  "classic/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 16.03125
+      },
+      "checkpoint_episode": 4,
+      "cost": 16.03125,
+      "episodes": 1,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00004-mvbhe3zj",
+      "best_episode": 4,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "20b50a242e12aa45badcd8d28b75d12222544cf6a352227f96c809a11ac62e0b",
+          "network.index": "3c5993c4bc9998011d2f0be76ef5f5955784c516b7bb0a42920ae435c8c71835"
+        },
+        "last": {
+          "network.data-00000-of-00001": "b429e000faf28601d9359c51c3c26db5d046d039bc46ca0011c72f24834404f8",
+          "network.index": "0a503cb4962b6af759c34871b233ea076bbcc19c75bab07e1c0658822b64edc9"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-etz4lt__",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "3ba106e217d80c20c9f742ec9a661f22664b2e5f46e26163b49fb1fecbcb5e14",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 16.03125
+    }
+  },
+  "normal/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 19.48046875
+      },
+      "checkpoint_episode": 6,
+      "cost": 19.48046875,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00006-t08emx3h",
+      "best_episode": 6,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "7a50c35d182d5ee088f655a30564d392fab7071c3a9808d61b07cff8d68ea060",
+          "network.index": "11ccd865cc890b0b012c94ee8b582aa70689079a06ab6fe9dceb7d8ad45b88d6"
+        },
+        "last": {
+          "network.data-00000-of-00001": "b9ff3565f0ac7b111f49c8afee52791f55b774f5444eaf09f1ba7c8527340874",
+          "network.index": "52d75d61698e5789b5c3c534ad9cd88c879f3ae4954a9cda199ccabafe3b3401"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41383,
+      "interactions": 128,
+      "last": "checkpoints/00008-q71yripo",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41383,
+      "schedule_sha256": "3b7bb0464a9ad5d3e9a276a75936cb2e3a23365b5cced2ce423a95d7418fe2ca",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 17.33984375
+    }
+  },
+  "normal/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 26.76953125
+      },
+      "checkpoint_episode": 8,
+      "cost": 26.76953125,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00008-ri5x0qa3",
+      "best_episode": 8,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "b0048bfe72719b388efd70cd257b2c2f6ded413ca41e934fe72f9fdc7b2ceb57",
+          "network.index": "35e5d8d4bf30b197bfb4d4f415ca011bf6dbaed1f5d7785e50a46fb13b212440"
+        },
+        "last": {
+          "network.data-00000-of-00001": "b0048bfe72719b388efd70cd257b2c2f6ded413ca41e934fe72f9fdc7b2ceb57",
+          "network.index": "35e5d8d4bf30b197bfb4d4f415ca011bf6dbaed1f5d7785e50a46fb13b212440"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41383,
+      "interactions": 128,
+      "last": "checkpoints/00008-ri5x0qa3",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41383,
+      "schedule_sha256": "8b8bb0c21b14087af830bf5fd5eba8fbc967b49bba66cb8795755fa870ac2c5c",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 21.7734375
+    }
+  },
+  "normal/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 20.046875
+      },
+      "checkpoint_episode": 6,
+      "cost": 20.046875,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00006-ncbj9erb",
+      "best_episode": 6,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "7eb7dd27e538c323f58dc4bab3a0576727114d83f971bfe0608b2caca1aa80d6",
+          "network.index": "ca0fb2df720f0562c7d68c40c98c83369f9c988d06bfda8a5daa586b4e33965c"
+        },
+        "last": {
+          "network.data-00000-of-00001": "88eb79468cd1d4b758ac753d5bb8062789fc165cf339c06c3509a78a03a7c869",
+          "network.index": "d18e6cccce9b6b6c7573ff1d6c790f34d800498bd21a3dd34242746c1bde199e"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41383,
+      "interactions": 128,
+      "last": "checkpoints/00008-izxxsgkz",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41383,
+      "schedule_sha256": "25efa6c2837ca5fa067775104da2edc5c4165c3b74e8f1b38ec416be330ccb57",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 20.59375
+    }
+  },
+  "uniform/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 20.8203125
+      },
+      "checkpoint_episode": 4,
+      "cost": 20.8203125,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00004-tymta01a",
+      "best_episode": 4,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "8557a089ccb10e660d310239ff375416abcd050722de57df35e158c2e557e723",
+          "network.index": "791138fc09d37823d2f9591c5ebda8562f40de2bad6a2900f249d23f9e1790c8"
+        },
+        "last": {
+          "network.data-00000-of-00001": "f69ccb4b51a0add45aede584c615bbebef796928fc1f3a020fd290eee8507070",
+          "network.index": "6f5badae0a1e3eeb1006f67615721efd5ffbd16fc30583f963e953c592e4bd80"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-mi2sl50c",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "3b7bb0464a9ad5d3e9a276a75936cb2e3a23365b5cced2ce423a95d7418fe2ca",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 21.6171875
+    }
+  },
+  "uniform/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 29.625
+      },
+      "checkpoint_episode": 6,
+      "cost": 29.625,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00006-bezooksa",
+      "best_episode": 6,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "1964be9af355e3207581ffd7c4af94c510a683fd3e4889df87cdc03d0a966f15",
+          "network.index": "289957482c761c298e76908f49c02da8a306eff616d81e89aa6092cb581df097"
+        },
+        "last": {
+          "network.data-00000-of-00001": "29e06664f40d69bcfd7717cc7e9899ddeb273ec039b9f1851266a10d2f6e7842",
+          "network.index": "9b87e7e9261eaa5a6f82524f7f8857410b8e551dae26cf831f6b4a97ca6c93de"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-gca5q2mq",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "8b8bb0c21b14087af830bf5fd5eba8fbc967b49bba66cb8795755fa870ac2c5c",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 28.171875
+    }
+  },
+  "uniform/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 24.9453125
+      },
+      "checkpoint_episode": 4,
+      "cost": 24.9453125,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00004-yruvzftv",
+      "best_episode": 4,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "d92b20a5a5cbc595700f023cbf99eb9394737b5ebc9579717dfd12590639ace6",
+          "network.index": "9c8c1103e6b7746bd2df89d9d47c6cf7991e68e455dd1f9dee4c393b7a137eea"
+        },
+        "last": {
+          "network.data-00000-of-00001": "e1bae61844f20f74337ef3680d85cdf198185cc5842a3c038ea2a160df301e11",
+          "network.index": "16f479af782875f4f05e34a683d5282c4188046aa1575f6e32d58a306ea7c2f1"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 41755,
+      "interactions": 128,
+      "last": "checkpoints/00008-6vn4gr35",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 41755,
+      "schedule_sha256": "25efa6c2837ca5fa067775104da2edc5c4165c3b74e8f1b38ec416be330ccb57",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 24.515625
+    }
+  },
+  "uniform_direct/mixed/BBB": {
+    "evaluation": {
+      "by_partner": {
+        "BBB": 37.0625
+      },
+      "checkpoint_episode": 2,
+      "cost": 37.0625,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-9movzv98",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "281f1127cdc709b06cb087d7572f20e03015ba9207586cad6369f05678da53cb",
+          "network.index": "f35dd59052cc8d5c34517a5045fb48f49ede8c83446f6a12cb3132ed095763fe"
+        },
+        "last": {
+          "network.data-00000-of-00001": "4db7dedf5a3da8076043caaae80d50646fd8cbfc5172706fd4f95e77355c9d2b",
+          "network.index": "e75111a199d4da837fc2a7dfafff470382e0079e4d13a544d71e7423dc226ac1"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 42003,
+      "interactions": 128,
+      "last": "checkpoints/00008-jjltr567",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 42003,
+      "schedule_sha256": "3b7bb0464a9ad5d3e9a276a75936cb2e3a23365b5cced2ce423a95d7418fe2ca",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 36.421875
+    }
+  },
+  "uniform_direct/mixed/RRR": {
+    "evaluation": {
+      "by_partner": {
+        "RRR": 46.75
+      },
+      "checkpoint_episode": 2,
+      "cost": 46.75,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-oyxxaw0w",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "3c058a791e57a35b2a6e78bdbd14c82440c130b04a043d52aaaa2bad8ce5f081",
+          "network.index": "a197082e378b92f0852a47b8ced338888457588c698119a71fa0c8ba20387dfc"
+        },
+        "last": {
+          "network.data-00000-of-00001": "0665b4ffe0f3ecb39bcc7807d8371a01cba4bda2e3b5c94d46d0bf4af3e4f354",
+          "network.index": "948a94f7b1af3e891d8bb0c29a309123a53a2b4885ce91c229652a212079e945"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 42003,
+      "interactions": 128,
+      "last": "checkpoints/00008-skbmoqhn",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 42003,
+      "schedule_sha256": "8b8bb0c21b14087af830bf5fd5eba8fbc967b49bba66cb8795755fa870ac2c5c",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 46.9609375
+    }
+  },
+  "uniform_direct/mixed/SSS": {
+    "evaluation": {
+      "by_partner": {
+        "SSS": 33.8515625
+      },
+      "checkpoint_episode": 2,
+      "cost": 33.8515625,
+      "episodes": 4,
+      "scalar_cases_checked": 1,
+      "valid_targets": null
+    },
+    "training": {
+      "best": "checkpoints/00002-vtotb0nm",
+      "best_episode": 2,
+      "checkpoint_sha256": {
+        "best": {
+          "network.data-00000-of-00001": "af8ed54f8227b01101c69c173dd5499916304f3a18101119bb5da8be124b962c",
+          "network.index": "9c066ec7c09f7fa8c82103d5ef4bdc768641bedf53786cd17f4994fa4d3bffd8"
+        },
+        "last": {
+          "network.data-00000-of-00001": "feac5c8f4c5795034a141d526dce9ff6ad51d906f4990514ac46025c53efa573",
+          "network.index": "b71617aed67ec547be04622cc025c3fe8bc9a0df6eec91249cdbbb283741eaec"
+        }
+      },
+      "decoder_parameters": 0,
+      "episode": 8,
+      "inference_parameters": 42003,
+      "interactions": 128,
+      "last": "checkpoints/00008-9fbraue2",
+      "normalizer_samples": [
+        0,
+        0
+      ],
+      "online_trainable_parameters": 42003,
+      "schedule_sha256": "25efa6c2837ca5fa067775104da2edc5c4165c3b74e8f1b38ec416be330ccb57",
+      "syncs": 14,
+      "updates": 97,
+      "valid_samples": [
+        0,
+        0
+      ],
+      "validation_cost": 34.484375
+    }
+  }
+}

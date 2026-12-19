@@ -1,0 +1,416 @@
+{
+  "basic": {
+    "manifest": {
+      "case": "basic",
+      "case_configuration": {
+        "adjustment": 2,
+        "base_stock": [
+          8,
+          8,
+          0,
+          0
+        ],
+        "current_receipt": false,
+        "demand": "basic",
+        "direct_max": null,
+        "holding": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "information_lead": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "inventory": 0,
+        "pipeline": 0,
+        "shipment_lead": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "shortage": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "excluded_legacy_paths": 63128,
+      "generator_sha256": "c8f6ce07df75df627c0e2c9bdb939b8722a249ef66f9851fe7370cacca42b229",
+      "horizon": 100,
+      "numpy": "1.26.4",
+      "registry_sha256": "7ff970876aa853cff240f49d6e3995c3709f0397eb1467cc4da48c1afe50664e",
+      "rule": "discrete uniform, both endpoints included",
+      "source_commit": "460d70fb63d8766e4c0cd1c682385313c9da4290",
+      "splits": {
+        "final": {
+          "dtype": "<i4",
+          "file": "final.npy",
+          "seed": 2026121902,
+          "sha256": "f47ffe60d09c9f28983bba4a5c345d4fe2becde0c1736ee1676c246f2a01dfd1",
+          "shape": [
+            256,
+            100
+          ]
+        },
+        "reference": {
+          "dtype": "<i4",
+          "file": "reference.npy",
+          "seed": 2026121903,
+          "sha256": "82ef4e357e9d99fafda0116512020aa6144a6dd169c916c86c6eb8d4104aaae1",
+          "shape": [
+            100,
+            100
+          ]
+        },
+        "smoke_eval": {
+          "dtype": "<i4",
+          "file": "smoke_eval.npy",
+          "seed": 2026121904,
+          "sha256": "e4ec0e43daa8c6b884dbad8149ff126e99630068c4b9fcd7ea0aa3573826b297",
+          "shape": [
+            4,
+            100
+          ]
+        },
+        "train": {
+          "bundled": "demandTr0-3.npy",
+          "dtype": "<i8",
+          "excluded_legacy_validation_tail": 16,
+          "seed": null,
+          "sha256": "4aed42c328b5ca64c95cd680f7768bb5097023edeb989e49503b279fb3b22aa4",
+          "shape": [
+            60984,
+            100
+          ]
+        },
+        "validation": {
+          "dtype": "<i4",
+          "file": "validation.npy",
+          "seed": 2026121901,
+          "sha256": "c7250c800f9497b99f05dc8b32fb5e20a59fb8dfe2e56a9357e4fc01a91e0435",
+          "shape": [
+            64,
+            100
+          ]
+        }
+      },
+      "v1_manifest_sha256": "a604bb3a661061cc71feba59c8d3b8e6484e7ba83462f44d4fd11cca3ca5172b"
+    },
+    "manifest_sha256": "17b625968f33e74a5fb11c99a0153e5d0abdd900fe410ef3dc40862d82b718e7"
+  },
+  "classic": {
+    "manifest": {
+      "case": "classic",
+      "case_configuration": {
+        "adjustment": 8,
+        "base_stock": [
+          32,
+          32,
+          32,
+          24
+        ],
+        "current_receipt": false,
+        "demand": "classic",
+        "direct_max": null,
+        "holding": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "information_lead": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "inventory": 12,
+        "pipeline": 4,
+        "shipment_lead": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "shortage": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "excluded_legacy_paths": 0,
+      "generator_sha256": "c8f6ce07df75df627c0e2c9bdb939b8722a249ef66f9851fe7370cacca42b229",
+      "horizon": 100,
+      "numpy": "1.26.4",
+      "registry_sha256": "7ff970876aa853cff240f49d6e3995c3709f0397eb1467cc4da48c1afe50664e",
+      "rule": "exactly one trajectory, 4 for the first four periods and 8 thereafter",
+      "source_commit": "460d70fb63d8766e4c0cd1c682385313c9da4290",
+      "splits": {
+        "final": {
+          "dtype": "<i4",
+          "file": "final.npy",
+          "seed": null,
+          "sha256": "aff3f35fcb5549a8e6fba8118c420eb5fe18e3b7824090e24bfa0388aaed2706",
+          "shape": [
+            1,
+            100
+          ]
+        },
+        "reference": {
+          "dtype": "<i4",
+          "file": "reference.npy",
+          "seed": null,
+          "sha256": "aff3f35fcb5549a8e6fba8118c420eb5fe18e3b7824090e24bfa0388aaed2706",
+          "shape": [
+            1,
+            100
+          ]
+        },
+        "smoke_eval": {
+          "dtype": "<i4",
+          "file": "smoke_eval.npy",
+          "seed": null,
+          "sha256": "aff3f35fcb5549a8e6fba8118c420eb5fe18e3b7824090e24bfa0388aaed2706",
+          "shape": [
+            1,
+            100
+          ]
+        },
+        "train": {
+          "dtype": "<i4",
+          "file": "train.npy",
+          "seed": null,
+          "sha256": "aff3f35fcb5549a8e6fba8118c420eb5fe18e3b7824090e24bfa0388aaed2706",
+          "shape": [
+            1,
+            100
+          ]
+        },
+        "validation": {
+          "dtype": "<i4",
+          "file": "validation.npy",
+          "seed": null,
+          "sha256": "aff3f35fcb5549a8e6fba8118c420eb5fe18e3b7824090e24bfa0388aaed2706",
+          "shape": [
+            1,
+            100
+          ]
+        }
+      }
+    },
+    "manifest_sha256": "888d18f42f0351f6428f59a960b98039d1fb6a54e72db2f5357683aae304ed9a"
+  },
+  "normal": {
+    "manifest": {
+      "case": "normal",
+      "case_configuration": {
+        "adjustment": 5,
+        "base_stock": [
+          48,
+          43,
+          41,
+          30
+        ],
+        "current_receipt": false,
+        "demand": "normal",
+        "direct_max": null,
+        "holding": [
+          1,
+          0.75,
+          0.5,
+          0.25
+        ],
+        "information_lead": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "inventory": 10,
+        "pipeline": 10,
+        "shipment_lead": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "shortage": [
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      "excluded_legacy_paths": 0,
+      "generator_sha256": "c8f6ce07df75df627c0e2c9bdb939b8722a249ef66f9851fe7370cacca42b229",
+      "horizon": 100,
+      "numpy": "1.26.4",
+      "registry_sha256": "7ff970876aa853cff240f49d6e3995c3709f0397eb1467cc4da48c1afe50664e",
+      "rule": "rint(N(10, 2**2)), clipped below at zero; ties to even",
+      "source_commit": "460d70fb63d8766e4c0cd1c682385313c9da4290",
+      "splits": {
+        "final": {
+          "dtype": "<i4",
+          "file": "final.npy",
+          "seed": 2026121912,
+          "sha256": "8ab85c7733da796fc59c8a29c18c176e28bc99c78691867fe51d79120a38afc0",
+          "shape": [
+            256,
+            100
+          ]
+        },
+        "reference": {
+          "dtype": "<i4",
+          "file": "reference.npy",
+          "seed": 2026121913,
+          "sha256": "86fe9816107ceb7a2f5473a0d3ec9786732774f8f1570910038cdece1e69ca25",
+          "shape": [
+            100,
+            100
+          ]
+        },
+        "smoke_eval": {
+          "dtype": "<i4",
+          "file": "smoke_eval.npy",
+          "seed": 2026121914,
+          "sha256": "c8a18ca36d6cd77338107f25eef496d329a4b8b94386ca8da3ed1d2fead4b083",
+          "shape": [
+            4,
+            100
+          ]
+        },
+        "train": {
+          "dtype": "<i4",
+          "file": "train.npy",
+          "seed": 2026121910,
+          "sha256": "c2cee9a92da46f75b3cd7ad3b83832dd84bc18122bc4f49dc2c1abb22f55e6b6",
+          "shape": [
+            6100,
+            100
+          ]
+        },
+        "validation": {
+          "dtype": "<i4",
+          "file": "validation.npy",
+          "seed": 2026121911,
+          "sha256": "de1b15630739fc692d6006d239605c7c294b18237f57323f295b90332783d0b5",
+          "shape": [
+            64,
+            100
+          ]
+        }
+      }
+    },
+    "manifest_sha256": "c3d390ea0d346ac84ad07f341dff8aee57b25a96ba332019ab3a274d9040cdb0"
+  },
+  "uniform": {
+    "manifest": {
+      "case": "uniform",
+      "case_configuration": {
+        "adjustment": 8,
+        "base_stock": [
+          19,
+          20,
+          20,
+          14
+        ],
+        "current_receipt": false,
+        "demand": "uniform",
+        "direct_max": null,
+        "holding": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "information_lead": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "inventory": 12,
+        "pipeline": 4,
+        "shipment_lead": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "shortage": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "excluded_legacy_paths": 0,
+      "generator_sha256": "c8f6ce07df75df627c0e2c9bdb939b8722a249ef66f9851fe7370cacca42b229",
+      "horizon": 100,
+      "numpy": "1.26.4",
+      "registry_sha256": "7ff970876aa853cff240f49d6e3995c3709f0397eb1467cc4da48c1afe50664e",
+      "rule": "discrete uniform, both endpoints included",
+      "source_commit": "460d70fb63d8766e4c0cd1c682385313c9da4290",
+      "splits": {
+        "final": {
+          "dtype": "<i4",
+          "file": "final.npy",
+          "seed": 2026121922,
+          "sha256": "ad49f44cc81eaeef9bc0a2a3d1a32b27310dc5864ad3278a96da3b54893456e5",
+          "shape": [
+            256,
+            100
+          ]
+        },
+        "reference": {
+          "dtype": "<i4",
+          "file": "reference.npy",
+          "seed": 2026121923,
+          "sha256": "3fa40710af0cf09994dffb1611facf5aa4ce4c872340057bd91e4b6a4dcbb436",
+          "shape": [
+            100,
+            100
+          ]
+        },
+        "smoke_eval": {
+          "dtype": "<i4",
+          "file": "smoke_eval.npy",
+          "seed": 2026121924,
+          "sha256": "679ea2ccfdd636b118db3162847e91f71e2dbe0faa7f0d339022b7702b59c5f1",
+          "shape": [
+            4,
+            100
+          ]
+        },
+        "train": {
+          "dtype": "<i4",
+          "file": "train.npy",
+          "seed": 2026121920,
+          "sha256": "d58868d5e52a923df98b0982cc6ce05ce78086827368d3f66bdf97b3654277e5",
+          "shape": [
+            6100,
+            100
+          ]
+        },
+        "validation": {
+          "dtype": "<i4",
+          "file": "validation.npy",
+          "seed": 2026121921,
+          "sha256": "f469b55255f2087afd603c036311797bed283a1f3349f1a8c62dae3a6673bad6",
+          "shape": [
+            64,
+            100
+          ]
+        }
+      }
+    },
+    "manifest_sha256": "71dac230d8fef2fd340cf0f46ed99e1a229639d92983e26d3b2beeefa8fcc46f"
+  }
+}

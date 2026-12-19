@@ -1,0 +1,95 @@
+{
+  "cases": {
+    "basic": {
+      "all_bs": {
+        "cost_max_abs_error": 0.0,
+        "episode_total": 454.0,
+        "periods": 100
+      },
+      "fixed_action": {
+        "cost_max_abs_error": 1.7763568394002505e-15,
+        "episode_total": 1742.0,
+        "periods": 100
+      }
+    },
+    "classic": {
+      "all_bs": {
+        "cost_max_abs_error": 0.0,
+        "episode_total": 180.0,
+        "periods": 100
+      },
+      "fixed_action": {
+        "cost_max_abs_error": 7.105427357601002e-15,
+        "episode_total": 6749.0,
+        "periods": 100
+      }
+    },
+    "normal": {
+      "all_bs": {
+        "cost_max_abs_error": 1.4210854715202004e-14,
+        "episode_total": 2505.75,
+        "periods": 100
+      },
+      "fixed_action": {
+        "cost_max_abs_error": 2.842170943040401e-14,
+        "episode_total": 12075.0,
+        "periods": 100
+      }
+    },
+    "uniform": {
+      "all_bs": {
+        "cost_max_abs_error": 8.881784197001252e-16,
+        "episode_total": 1217.5,
+        "periods": 100
+      },
+      "fixed_action": {
+        "cost_max_abs_error": 7.105427357601002e-15,
+        "episode_total": 8037.5,
+        "periods": 100
+      }
+    }
+  },
+  "official_bundled_cost_conventions": {
+    "basic": {
+      "file": "demandTs0-3.npy",
+      "hu_all_bs": 1.99,
+      "legacy_discounted_scaled_100": 2.0065704954897714,
+      "official_discounted_scaled_101": 2.010504790534873,
+      "paths": 100,
+      "period_cost_mean_stages": 1.7076499999999997,
+      "period_cost_sum_stages": 6.830599999999999,
+      "sha256": "014180c62c3469d1003bd8278d7ac764b04ae5f4c0b0f8110a51768397779f0a"
+    },
+    "classic": {
+      "file": "demandTs2.npy",
+      "hu_all_bs": 0.34,
+      "legacy_discounted_scaled_100": 0.3469161172252885,
+      "official_discounted_scaled_101": 0.34344695605303555,
+      "paths": 1,
+      "period_cost_mean_stages": 0.45,
+      "period_cost_sum_stages": 1.8,
+      "sha256": "d7d5a500aa48291c0f85253a418b94679d53f8afa981fdf47310d43802f102da"
+    },
+    "normal": {
+      "file": "demandTs1-10-2.npy",
+      "hu_all_bs": 4.22,
+      "legacy_discounted_scaled_100": 4.063172395888586,
+      "official_discounted_scaled_101": 4.081028171929701,
+      "paths": 100,
+      "period_cost_mean_stages": 3.2740125,
+      "period_cost_sum_stages": 13.09605,
+      "sha256": "ea50c939690eba0bdf77a63d11cc81af8c3864ade5ec7b22a9f5c60285c3c29d"
+    },
+    "uniform": {
+      "file": "demandTs0-9.npy",
+      "hu_all_bs": 3.94,
+      "legacy_discounted_scaled_100": 3.9892043531399555,
+      "official_discounted_scaled_101": 4.002462309608556,
+      "paths": 100,
+      "period_cost_mean_stages": 3.2630874999999997,
+      "period_cost_sum_stages": 13.052349999999999,
+      "sha256": "02d8265ad929b13715d2b1b6369b17b8781fe0a6328ef64eef9d754078a4078b"
+    }
+  },
+  "upstream_commit": "ca2bb90a5ee3a45fa89cfadf56354369a62bf5a8"
+}
