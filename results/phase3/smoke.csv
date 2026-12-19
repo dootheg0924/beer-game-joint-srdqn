@@ -1,0 +1,11 @@
+model,episode,updates,parameters,best
+detached-nearfar-z16,3,269,46051,40.909375
+joint-cumulative8-z16,3,269,46051,34.98375
+joint-far-z16,3,269,46051,28.703125
+joint-near-z16,3,269,46051,28.594375
+joint-nearfar-z16,3,269,46051,34.095
+joint-step8-z16,3,269,46051,34.707499999999996
+joint-total-z16,3,269,46051,30.648125
+joint-window4-z16,3,269,46051,43.886875
+matched-z16,3,269,46051,26.014375
+mixed,3,269,41011,19.28625

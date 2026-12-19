@@ -1,0 +1,75 @@
+{
+  "replicate": {
+    "best": 14.127265625,
+    "candidate": "joint-total-z8",
+    "control": "matched-z8",
+    "latent": 8,
+    "matched_minus_joint": 3.7870312499999983
+  },
+  "rule": "matched-minus-joint, best, latent, name",
+  "table": [
+    {
+      "best": 14.127265625,
+      "candidate": "joint-total-z8",
+      "control": "matched-z8",
+      "latent": 8,
+      "matched_minus_joint": 3.7870312499999983
+    },
+    {
+      "best": 16.031796875,
+      "candidate": "joint-total-z32",
+      "control": "matched-z32",
+      "latent": 32,
+      "matched_minus_joint": 1.409296874999999
+    },
+    {
+      "best": 17.355703125,
+      "candidate": "joint-nearfar-z32",
+      "control": "matched-z32",
+      "latent": 32,
+      "matched_minus_joint": 0.08539062499999872
+    },
+    {
+      "best": 17.698789062499998,
+      "candidate": "joint-step8-z32",
+      "control": "matched-z32",
+      "latent": 32,
+      "matched_minus_joint": -0.25769531249999744
+    },
+    {
+      "best": 18.2635546875,
+      "candidate": "joint-step8-z8",
+      "control": "matched-z8",
+      "latent": 8,
+      "matched_minus_joint": -0.349257812500003
+    },
+    {
+      "best": 18.58109375,
+      "candidate": "joint-nearfar-z8",
+      "control": "matched-z8",
+      "latent": 8,
+      "matched_minus_joint": -0.6667968750000028
+    },
+    {
+      "best": 18.938828125,
+      "candidate": "joint-step8-z4",
+      "control": "matched-z4",
+      "latent": 4,
+      "matched_minus_joint": -0.6747265625000018
+    },
+    {
+      "best": 19.7633203125,
+      "candidate": "joint-nearfar-z4",
+      "control": "matched-z4",
+      "latent": 4,
+      "matched_minus_joint": -1.4992187500000007
+    },
+    {
+      "best": 21.3020703125,
+      "candidate": "joint-total-z4",
+      "control": "matched-z4",
+      "latent": 4,
+      "matched_minus_joint": -3.037968750000001
+    }
+  ]
+}

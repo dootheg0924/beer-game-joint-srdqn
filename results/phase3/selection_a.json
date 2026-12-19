@@ -1,0 +1,40 @@
+{
+  "rule": "mean best, mean tail median, name",
+  "table": [
+    {
+      "candidate": "joint-step8-z16",
+      "mean_best": 16.842968750000004,
+      "mean_tail_median": 22.470722656249997
+    },
+    {
+      "candidate": "joint-cumulative8-z16",
+      "mean_best": 17.501210937499998,
+      "mean_tail_median": 25.126484375
+    },
+    {
+      "candidate": "joint-window4-z16",
+      "mean_best": 17.9399609375,
+      "mean_tail_median": 32.16271484375
+    },
+    {
+      "candidate": "joint-far-z16",
+      "mean_best": 18.56912109375,
+      "mean_tail_median": 34.478125
+    },
+    {
+      "candidate": "joint-nearfar-z16",
+      "mean_best": 18.80140625,
+      "mean_tail_median": 28.111757812500002
+    },
+    {
+      "candidate": "joint-near-z16",
+      "mean_best": 20.565234375,
+      "mean_tail_median": 24.993906250000002
+    },
+    {
+      "candidate": "joint-total-z16",
+      "mean_best": 23.90416015625,
+      "mean_tail_median": 37.16046875
+    }
+  ]
+}

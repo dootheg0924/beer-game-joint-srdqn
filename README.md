@@ -104,6 +104,7 @@ python -m beer_game.experiments.local_supply_auxiliary smoke --jobs 2
 | 실험 결과 확인 | [모델 비교](results/local_supply_auxiliary/) · [운영 지표와 거래처 정책 전환](docs/supply_when_where/results.md) · [동일 상태 발주 비교](results/local_supply_ordering/) |
 | Phase 2 벤치마크 실행 | [환경 설정과 실행 명령](docs/phase2/protocol.md) · [All-BS 및 검증 결과](docs/phase2/results.md) |
 | Phase 2.5 baseline calibration | [학습 설정과 실행 명령](docs/phase25/protocol.md) · [학습 곡선과 예산 비교](docs/phase25/results.md) |
+| Phase 3 공급 표현 학습 | [타깃·용량 실험 프로토콜](docs/phase3/protocol.md) · [검증 및 실험 결과](docs/phase3/results.md) |
 | 초기 실험 재현 | [기존 SRDQN](docs/srdqn-baseline.md) · [거래처 상태 복원](docs/rq1/reproduction.md) · [정책 진단](docs/partner_diagnostics/protocol.md) |
 
 저장소에는 수요 데이터와 집계 결과가 포함된다. 학습한 가중치와 개별 실행 로그는 로컬에서 생성한다. 결과 파일의 코드 해시는 실험 당시 버전을 기록한 값이다.

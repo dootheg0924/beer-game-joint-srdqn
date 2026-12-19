@@ -1,0 +1,118 @@
+{
+  "common_analysis_smoke": {
+    "gradient": true,
+    "probe": true,
+    "utilization": true
+  },
+  "legacy_bitwise_trials": [
+    "mixed",
+    "joint-nearfar-z16",
+    "detached-nearfar-z16"
+  ],
+  "mixed_reuse": {
+    "basic": {
+      "best_episode": 2600,
+      "directory": "/home/rnjsd/projects/DeepBeerInventory-RL/logs/phase25/warehouse/basic/mixed/s4",
+      "episode": 5000,
+      "frozen_validation_exact": true,
+      "run_sha256": "c17ebfe6f50d9787953bf8c33c1576831df343748277b8d1ea23cb566b604a37",
+      "schedule_sha256": "310c4bfa0fae86eb0f03d40ffd87b976d2d08e8325f8b645e1d43e5c539eb481",
+      "summary_sha256": "186a3ab3773786f6944c2fb34c138dc8176a465dad5993ff8d0d782b9ea39373"
+    },
+    "normal": {
+      "best_episode": 4600,
+      "directory": "/home/rnjsd/projects/DeepBeerInventory-RL/logs/phase25/warehouse/normal/mixed/s4",
+      "episode": 5000,
+      "frozen_validation_exact": true,
+      "run_sha256": "2da9f30abbdeae56930bfe47327bd0c8629b92226f74384a82b4a06f57a8d43d",
+      "schedule_sha256": "7c0a4195e59c7cf7934e344b7a14a43bfa265820eea5c5162b10c92120ffc5ba",
+      "summary_sha256": "5d492fa5f3ec3356fe1b35893456fb8a3ae55bd2383135e38f2fcaf25c7779ad"
+    }
+  },
+  "normal_step8_z8_restart": {
+    "exact_fields": [
+      "network",
+      "optimizer",
+      "replay",
+      "normalizer",
+      "rng",
+      "validation"
+    ],
+    "restart_after_episode": 1,
+    "uninterrupted_episodes": 2
+  },
+  "smoke_models": [
+    {
+      "best": "40.909375",
+      "episode": "3",
+      "model": "detached-nearfar-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "34.98375",
+      "episode": "3",
+      "model": "joint-cumulative8-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "28.703125",
+      "episode": "3",
+      "model": "joint-far-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "28.594375",
+      "episode": "3",
+      "model": "joint-near-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "34.095",
+      "episode": "3",
+      "model": "joint-nearfar-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "34.707499999999996",
+      "episode": "3",
+      "model": "joint-step8-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "30.648125",
+      "episode": "3",
+      "model": "joint-total-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "43.886875",
+      "episode": "3",
+      "model": "joint-window4-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "26.014375",
+      "episode": "3",
+      "model": "matched-z16",
+      "parameters": "46051",
+      "updates": "269"
+    },
+    {
+      "best": "19.28625",
+      "episode": "3",
+      "model": "mixed",
+      "parameters": "41011",
+      "updates": "269"
+    }
+  ],
+  "unit_tests_passed": 40,
+  "warehouse_order_earliest_impact_periods": 4
+}

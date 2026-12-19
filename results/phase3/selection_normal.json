@@ -1,0 +1,17 @@
+{
+  "episodes": 5000,
+  "phase_a_table_sha256": "07bd47cb42ca1d758345956a5de162b3d25f3569a707329b314d0e8e901c2efb",
+  "phase_b_table_sha256": "63517a2acf78e7c78d8eb38da66600a1f72a5af54572c93fcefe500a51a806b8",
+  "seeds": [
+    4,
+    5
+  ],
+  "variants": [
+    "mixed",
+    "matched-z16",
+    "joint-nearfar-z16",
+    "joint-step8-z16",
+    "joint-total-z8",
+    "matched-z8"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "correlations": {
+    "effective_rank__policy_best": {
+      "n": 32,
+      "spearman": -0.11436950146627566
+    },
+    "fraction_conflict__tail_iqr": {
+      "n": 24,
+      "spearman": -0.049465120390561036
+    },
+    "on_policy_step_nrmse__policy_best": {
+      "n": 32,
+      "spearman": 0.28115835777126097
+    },
+    "shared_step_nrmse__curve_auc": {
+      "n": 32,
+      "spearman": -0.05975073313782991
+    },
+    "shared_step_nrmse__policy_best": {
+      "n": 32,
+      "spearman": 0.1818181818181818
+    },
+    "weighted_to_td__tail_iqr": {
+      "n": 30,
+      "spearman": 0.05561181504478529
+    }
+  },
+  "scope": "Completed Basic runs, exploratory associations across model \u00d7 seed; no causal interpretation"
+}
